@@ -1,0 +1,13 @@
+﻿{
+  "name": "node-mysql-docker",
+  "version": "1.0.0",
+  "main": "dist/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "start:prod": "node dist/index.js",
+    "build": "echo 'Build step (if needed)'"
+  },
+  "dependencies": {
+    "mysql2": "^3.3.0"
+  }
+}
